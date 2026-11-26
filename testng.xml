@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TestingAug" parallel="methods" thread-count="5">
+<listeners>
+<listener class-name="org.runner.FailureAll"></listener>
+</listeners>
+<test name="Testing">
+	<classes>
+		<class name="org.runner.Test2"></class>
+	</classes>
+
+</test>
+</suite> <!--
+Suite -->
